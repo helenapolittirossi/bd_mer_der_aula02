@@ -1,0 +1,9 @@
+id_venda;id_cliente;data_venda;forma_pagamento;valor_total
+1;1;15/06/2025;Cartão de Crédito;99,80
+2;2;16/06/2025;Pix;59,90
+3;3;17/06/2025;Pix;49,90
+4;4;18/06/2025;Cartão de Crédito;39,90
+5;5;19/06/2025;Pix;149,90
+6;6;20/06/2025;Pix;99,80
+7;7;21/06/2025;Cartão de Débito;89,80
+8;8;22/06/2025;Cartão de Débito;109,80
