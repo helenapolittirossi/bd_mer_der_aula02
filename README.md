@@ -1,7 +1,7 @@
 # Projeto: Gestão de Pedidos Livraria
 
-![MER DER Conceitual](./MER DER Conceitual.png)
-![MER DER Lógico](./MER DER Lógico.drawio.png)
+![MER DER Conceitual](./merder.conceitual.png)
+![MER DER Lógico](./merder.logico.png)
 
 ## Dicionário de Dados
 
